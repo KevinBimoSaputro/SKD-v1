@@ -1,0 +1,6 @@
+supabase
+python-dotenv
+matplotlib
+streamlit
+pandas
+bcrypt
